@@ -1,0 +1,90 @@
+SYSTEM REQUIREMENTS
+
+Operating System: Windows
+
+Python Version: 3.11.x
+
+IDE / Terminal: VS Code / PowerShell
+
+Browser: Chrome / Edge
+
+API: Google AI Studio (Gemini)
+
+📁 STEP 1 — OPEN PROJECT DIRECTORY
+
+Open PowerShell and navigate to your project folder:
+
+cd C:\Users\malot\OneDrive\Desktop\learning_system
+
+🐍 STEP 2 — CREATE VIRTUAL ENVIRONMENT (ONE TIME)
+
+Skip this step if venv already exists.
+
+python -m venv venv
+
+⚡ STEP 3 — ACTIVATE VIRTUAL ENVIRONMENT
+.\venv\Scripts\Activate.ps1
+
+
+✅ You must see:
+
+(venv)
+
+📦 STEP 4 — INSTALL DEPENDENCIES
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+
+
+requirements.txt contains:
+
+streamlit
+langgraph>=0.0.40
+langchain
+langchain-google-genai
+  
+
+learning_system/
+│
+├── app.py
+├── requirements.txt
+│
+├── data/
+│   ├── learning_history.json
+│   └── feedback_store.json
+│
+├── agents/
+│   ├── __init__.py
+│   ├── persona.py
+│   ├── planner.py
+│   ├── researcher.py
+│   ├── evaluator.py
+│   ├── curriculum.py
+│   └── feedback.py
+│
+└── orchestrator/
+    ├── __init__.py
+    └── graph.py
+If JSON files do not exist, create them and put:
+
+[]
+STEP 6 — QUICK SANITY CHECK (OPTIONAL BUT SAFE)
+python -c "from orchestrator.graph import build_graph; print('Graph OK')"
+
+
+Expected output:
+
+Graph OK
+
+STEP 7 — RUN THE APPLICATION
+streamlit run app.py
+
+
+You will see:
+
+Local URL: http://localhost:8501
+
+STEP 8 — USE THE APPLICATION (BROWSER)
+
+Open browser → go to:
+
+http://localhost:8501s

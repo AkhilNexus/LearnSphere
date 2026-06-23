@@ -1,0 +1,5 @@
+venv/
+project_4-2/
+__pycache__/
+*.pyc
+.env

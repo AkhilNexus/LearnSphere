@@ -1,0 +1,4 @@
+streamlit>=1.35.0
+langgraph>=0.0.40
+langchain>=0.2.0
+langchain-google-genai>=1.0.0
